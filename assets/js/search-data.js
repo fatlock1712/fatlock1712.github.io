@@ -397,7 +397,7 @@ ninja.data = [{
           title: 'Finished a side project (schedule finder) during the summer, and now wait for...',
           description: "",
           section: "News",},{id: "news-published-a-small-game-i-made-during-the-spring-break-game",
-          title: 'Published a small game I made during the Spring break Game.',
+          title: 'Published a small game I made during the Spring break. Game.',
           description: "",
           section: "News",},{id: "news-competed-with-team-oregon-in-scc-connect-26-placing-15th-28-4th-us-team-in-multicomponent-flow-code-mfc-planning-to-write-a-postmortem-soon-leaderboard",
           title: 'Competed with Team Oregon in SCC Connect 26, placing 15th/28 (4th US team)...',
