@@ -400,7 +400,7 @@ ninja.data = [{
           title: 'Published a small game I made during the Spring break Game.',
           description: "",
           section: "News",},{id: "news-competed-with-team-oregon-in-scc-connect-26-placing-25th-28-overall-and-15th-28-in-multicomponent-flow-code-mfc-planning-to-write-a-postmortem-soon-leaderboard",
-          title: 'Competed with Team Oregon in SCC Connect ‘26, placing 25th/28 overall and 15th/28...',
+          title: 'Competed with Team Oregon in SCC Connect 26, placing 25th/28 overall and 15th/28...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
