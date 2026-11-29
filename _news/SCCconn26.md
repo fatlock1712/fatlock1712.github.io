@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Competed with Team Oregon in **SCC Connect '26**, placing **25th/28 overall** and **15th/28 in Multicomponent Flow Code (MFC)**. Planning to write a postmortem soon! [Leaderboard](https://drive.google.com/file/d/17XmQAfbZ2Kk1YFPXEyQSCVFseETVZ4Ed/view?usp=sharing)
+Competed with Team Oregon in SCC Connect 26, placing 25th/28 overall and 15th/28 in Multicomponent Flow Code (MFC). Planning to write a postmortem soon! [Leaderboard](https://drive.google.com/file/d/17XmQAfbZ2Kk1YFPXEyQSCVFseETVZ4Ed/view?usp=sharing)
